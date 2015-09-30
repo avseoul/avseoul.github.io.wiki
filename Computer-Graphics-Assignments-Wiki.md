@@ -1,4 +1,9 @@
 # Computer Graphics Fall 2015 @CS
+### Personal Assignments wiki
+   * [AV](http://avseoul.github.io/Casestudy_FragmentShader/index.html)
+   * [Seth](http://polyrhythmatic.github.io/computer-graphics/index.html)
+   * [AJ](http://ajlevine.com/itp/category/computer-graphics/)
+   * [Jia](http://ohjia.github.io/computer-graphics)
 
 ### Assignment01
    * [AV](http://avseoul.github.io/Casestudy_FragmentShader/index.html)

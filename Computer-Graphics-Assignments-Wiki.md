@@ -1,4 +1,4 @@
-# Computer Graphics Assignments Wiki
+# Computer Graphics Fall 2015 @CS
 
 ### Assignment01
    * [AV](http://avseoul.github.io/Casestudy_FragmentShader/index.html)

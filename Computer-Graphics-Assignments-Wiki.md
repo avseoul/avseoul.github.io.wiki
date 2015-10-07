@@ -16,3 +16,6 @@
 ### Assignment03
    * [AV](http://avseoul.github.io/Casestudy_Noise/index.html)
    * [Seth] (http://polyrhythmatic.github.io/computer-graphics/assignment3-2.html)
+
+### Assignment04
+   * [AV](http://avseoul.github.io/Casestudy_MoreRaytracing/index.html)

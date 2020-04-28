@@ -13,4 +13,5 @@
 > --rebase
 
 > Rebase the current branch onto the commit recorded in the superproject. If this option is given, the submodule's HEAD will not be detached.
+
 `$ git submodule update --remote --merge (or --rebase)`
